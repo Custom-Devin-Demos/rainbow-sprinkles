@@ -34,13 +34,13 @@
 
   ```ts
   // sprinkles.css.ts
-  import { defineProperties } from "rainbow-sprinkles";
-  import { layer } from "@vanilla-extract/css";
+  import { defineProperties } from 'rainbow-sprinkles';
+  import { layer } from '@vanilla-extract/css';
 
   export const sprinklesLayer = layer();
 
   const properties = defineProperties({
-    "@layer": sprinklesLayer,
+    '@layer': sprinklesLayer,
     // etc.
   });
   ```
@@ -219,7 +219,7 @@
 
   ```tsx
   // App.tsx
-  import { rainbowSprinkles } from "./rainbow-sprinkles.css";
+  import { rainbowSprinkles } from './rainbow-sprinkles.css';
 
   const Box = (props) => {
     const { className, style, otherProps } = rainbowSprinkles(props);
