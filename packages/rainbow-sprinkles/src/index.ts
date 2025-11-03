@@ -1,3 +1,4 @@
 export { defineProperties } from './defineProperties';
 export { createRainbowSprinkles } from './createRainbowSprinkles';
-export type { SprinklesFn } from './createRuntimeFn'
+export type { SprinklesFn } from './createRuntimeFn';
+export type { ExposedClassNames, ExposedVars } from './types';

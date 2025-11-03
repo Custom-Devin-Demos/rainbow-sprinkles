@@ -172,7 +172,7 @@ import { defineProperties } from 'rainbow-sprinkles';
 export const sprinklesLayer = layer();
 
 const properties = defineProperties({
-  '@layer': sprinklesLayer
+  '@layer': sprinklesLayer,
   // etc.
 });
 ```
